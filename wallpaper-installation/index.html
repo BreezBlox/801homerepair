@@ -356,14 +356,18 @@
         </div>
         <figure class="hero-art">
           <div class="hero-carousel-frame" id="wallpaper-carousel" role="region" aria-roledescription="carousel" aria-label="Completed wallpaper projects">
-            <img class="hero-photo" id="wallpaper-carousel-image" src="assets/wallpaper-projects/nursery-wallpaper.jpg" alt="Nursery feature wall with wallpaper above painted accent trim" width="1280" height="960" fetchpriority="high">
+            <img class="hero-photo" id="wallpaper-carousel-image" src="assets/wallpaper-projects/full-room-after-overview.jpg" alt="Finished room with floral wallpaper installed across the walls" width="1280" height="960" fetchpriority="high">
             <button class="carousel-arrow carousel-arrow--previous" id="wallpaper-carousel-previous" type="button" aria-label="Show previous finished wallpaper photo" aria-controls="wallpaper-carousel-image">‹</button>
             <button class="carousel-arrow carousel-arrow--next" id="wallpaper-carousel-next" type="button" aria-label="Show next finished wallpaper photo" aria-controls="wallpaper-carousel-image">›</button>
           </div>
           <div class="carousel-footer">
-            <figcaption class="art-caption" aria-live="polite"><strong id="wallpaper-carousel-title">Nursery refresh</strong><span id="wallpaper-carousel-count">Finished project 1 of 6</span></figcaption>
+            <figcaption class="art-caption" aria-live="polite"><strong id="wallpaper-carousel-title">Full-room floral wallpaper</strong><span id="wallpaper-carousel-count">Finished photo 1 of 10</span></figcaption>
             <div class="carousel-dots" role="group" aria-label="Choose a finished wallpaper photo">
-              <button class="carousel-dot" type="button" aria-label="Show nursery refresh photo" aria-pressed="true"></button>
+              <button class="carousel-dot" type="button" aria-label="Show full-room wallpaper overview" aria-pressed="true"></button>
+              <button class="carousel-dot" type="button" aria-label="Show second full-room wallpaper view" aria-pressed="false"></button>
+              <button class="carousel-dot" type="button" aria-label="Show wrapped window-return detail" aria-pressed="false"></button>
+              <button class="carousel-dot" type="button" aria-label="Show window-return and sill detail" aria-pressed="false"></button>
+              <button class="carousel-dot" type="button" aria-label="Show nursery refresh photo" aria-pressed="false"></button>
               <button class="carousel-dot" type="button" aria-label="Show powder-room wallpaper photo" aria-pressed="false"></button>
               <button class="carousel-dot" type="button" aria-label="Show floral mural photo" aria-pressed="false"></button>
               <button class="carousel-dot" type="button" aria-label="Show Draper mother's room photo one" aria-pressed="false"></button>
@@ -437,6 +441,18 @@
           <p>Before-and-after views, installation progress, and finished details from recent projects.</p>
         </div>
         <div class="gallery">
+          <article class="wallpaper-project wallpaper-project--wide">
+              <div class="wallpaper-project-copy"><h3>Full-room floral wallpaper installation</h3><p>Installed floral wallpaper throughout the room and wrapped it into the window returns. The full-room project called for 40 rolls of wallpaper.</p></div>
+            <div class="project-photos project-photos--four">
+              <figure><img src="assets/wallpaper-projects/full-room-before-1.jpg" alt="Room with hardwood floors and windows before wallpaper installation" width="1200" height="1600" loading="lazy"><figcaption>Before · window wall</figcaption></figure>
+              <figure><img src="assets/wallpaper-projects/full-room-before-2.jpg" alt="Unpapered room with interior doors before wallpaper installation" width="1200" height="1600" loading="lazy"><figcaption>Before · room view</figcaption></figure>
+              <figure><img src="assets/wallpaper-projects/full-room-40-rolls.jpg" alt="Forty wallpaper rolls staged for the full project" width="1200" height="1600" loading="lazy"><figcaption>40 rolls for the project</figcaption></figure>
+              <figure><img src="assets/wallpaper-projects/full-room-after-overview.jpg" alt="Finished room with floral wallpaper across the walls" width="1280" height="960" loading="lazy"><figcaption>Finished room view</figcaption></figure>
+              <figure><img src="assets/wallpaper-projects/full-room-after-angle.jpg" alt="Second view of the room after floral wallpaper installation" width="1280" height="960" loading="lazy"><figcaption>Finished from another angle</figcaption></figure>
+              <figure><img src="assets/wallpaper-projects/full-room-window-return-closeup.jpg" alt="Floral wallpaper fitted into the inside window return" width="1200" height="1600" loading="lazy"><figcaption>Wrapped window return</figcaption></figure>
+              <figure><img src="assets/wallpaper-projects/full-room-window-return-detail.jpg" alt="Floral wallpaper wrapped around the window returns and sill" width="1200" height="1600" loading="lazy"><figcaption>Window returns and sill</figcaption></figure>
+            </div>
+          </article>
           <article class="wallpaper-project wallpaper-project--wide">
             <div class="wallpaper-project-copy"><h3>Nursery refresh</h3><p>Added accent trim, painted the room, and finished with a wallpaper feature wall.</p></div>
             <div class="project-photos project-photos--three">
@@ -728,6 +744,10 @@
     const form = document.querySelector('#wallpaper-form');
     const statusMessage = document.querySelector('#wallpaper-form-status');
     const wallpaperSlides = [
+      { src: 'assets/wallpaper-projects/full-room-after-overview.jpg', alt: 'Finished room with floral wallpaper installed across the walls', title: 'Full-room floral wallpaper' },
+      { src: 'assets/wallpaper-projects/full-room-after-angle.jpg', alt: 'Second finished view of the room with floral wallpaper', title: 'Full-room floral wallpaper' },
+      { src: 'assets/wallpaper-projects/full-room-window-return-closeup.jpg', alt: 'Floral wallpaper fitted into the inside window return', title: 'Wrapped window return' },
+      { src: 'assets/wallpaper-projects/full-room-window-return-detail.jpg', alt: 'Floral wallpaper wrapped around the window returns and sill', title: 'Window returns and sill' },
       { src: 'assets/wallpaper-projects/nursery-wallpaper.jpg', alt: 'Nursery feature wall with wallpaper above painted accent trim', title: 'Nursery refresh' },
       { src: 'assets/wallpaper-projects/powder-room-wallpaper.jpg', alt: 'Ski-pattern wallpaper installed behind a toilet', title: 'Powder-room feature wall' },
       { src: 'assets/wallpaper-projects/floral-mural-after.jpg', alt: 'Oversized three-dimensional floral mural installed on a room wall', title: 'Floral mural' },
@@ -747,7 +767,7 @@
       carouselImage.src = slide.src;
       carouselImage.alt = slide.alt;
       carouselTitle.textContent = slide.title;
-      carouselCount.textContent = `Finished project ${currentWallpaperSlide + 1} of ${wallpaperSlides.length}`;
+      carouselCount.textContent = `Finished photo ${currentWallpaperSlide + 1} of ${wallpaperSlides.length}`;
       carouselDots.forEach((dot, dotIndex) => dot.setAttribute('aria-pressed', String(dotIndex === currentWallpaperSlide)));
     }
 
