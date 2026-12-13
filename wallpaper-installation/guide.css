@@ -1,0 +1,37 @@
+.section{padding:56px var(--pad)}
+.section.alt{background:#efe9de}
+.section .container{max-width:1320px;margin:auto}
+.section-head{max-width:820px;margin:0 auto 36px;text-align:center}
+.section h2{font-size:clamp(35px,4vw,62px);margin-bottom:20px}
+.section h3{font:normal clamp(23px,2vw,32px)/1.15 Georgia;margin:0 0 10px}
+.section p{margin:0 0 14px}
+.section p:last-child{margin:0}
+.section .eyebrow{font:bold 13px/1.5 Arial;text-transform:uppercase;letter-spacing:.14em;color:#82602b}
+.section-grid,.feature-band,.gallery,.guide-two-col,.guide-types,.project-photos,.steps,.guide-stack,.service-cards{display:grid;gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.section-grid,.feature-band{align-items:center;gap:6vw}
+.warm{background:var(--ink);color:#fffaf0}
+.warm .eyebrow{color:var(--g)}
+.service-cards,.guide-stack{grid-template-columns:1fr}
+.service-card,.step,.guide-panel,.wallpaper-project{border:1px solid #dcd4c6;border-radius:12px;background:#fffcf6;padding:clamp(18px,2vw,34px)}
+.service-icon{display:none}
+.wallpaper-project--wide{grid-column:1/-1}
+.project-photos{margin-top:20px;gap:12px}
+.project-photos--four{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure{margin:0}
+figure img{height:auto;border-radius:8px}
+figcaption{font-size:14px;margin-top:6px;color:#635849}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.section li{margin:9px 0}
+.section li::marker{color:#b18b4a}
+.guide-callout,.guide-type{background:#f3ede1;padding:18px;border-radius:8px}
+.guide-cta,.city-list{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:24px 0}
+.guide-cta p{margin:0}
+details{padding:16px 0;border-bottom:1px solid #ddd5c6}
+summary{cursor:pointer;font-weight:bold}
+details[open] summary{margin-bottom:10px}
+@media(max-width:850px){
+.section{padding:38px 5vw}
+.section-grid,.feature-band,.gallery,.guide-two-col,.steps,.guide-types{grid-template-columns:1fr}
+.project-photos--four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.section ul,.section ol{padding-left:20px}
+}

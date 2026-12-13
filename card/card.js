@@ -31,24 +31,20 @@ function routeWithSource(path, source, hash) {
 }
 
 function setupTrackedLinks(source) {
-  const quoteBtn = document.getElementById("quoteBtn");
   const saveBtn = document.getElementById("saveBtn");
   const areasLink = document.getElementById("areasLink");
   const faqLink = document.getElementById("faqLink");
   const contactLink = document.getElementById("contactLink");
   const homeLink = document.getElementById("homeLink");
 
-  if (quoteBtn) {
-    quoteBtn.setAttribute("href", routeWithSource("/", source, "contact"));
-  }
   if (saveBtn) {
     saveBtn.setAttribute("href", routeWithSource("/801-home-repair.vcf", source));
   }
   if (areasLink) {
-    areasLink.setAttribute("href", routeWithSource("/", source, "areas"));
+    areasLink.setAttribute("href", routeWithSource("/", source, "services"));
   }
   if (faqLink) {
-    faqLink.setAttribute("href", routeWithSource("/", source, "faq"));
+    faqLink.setAttribute("href", routeWithSource("/reviews/", source));
   }
   if (contactLink) {
     contactLink.setAttribute("href", routeWithSource("/", source, "contact"));
@@ -56,18 +52,6 @@ function setupTrackedLinks(source) {
   if (homeLink) {
     homeLink.setAttribute("href", routeWithSource("/", source));
   }
-}
-
-function setupTextMessage(source) {
-  const textBtn = document.getElementById("textBtn");
-  if (!textBtn) {
-    return;
-  }
-
-  const href = textBtn.getAttribute("href") || "";
-  const phone = href.replace(/^sms:/, "").split("?")[0];
-  const body = "Hi Rob, I need help with [job type] in [city/zip]. Source: " + source;
-  textBtn.setAttribute("href", "sms:" + phone + "?body=" + encodeURIComponent(body));
 }
 
 function setupCopyLink(source) {
@@ -104,6 +88,5 @@ function setupSourceNote(source) {
 
 const source = getAttributionSource();
 setupTrackedLinks(source);
-setupTextMessage(source);
 setupCopyLink(source);
 setupSourceNote(source);

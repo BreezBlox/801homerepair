@@ -9,11 +9,6 @@
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#171716">
   <link rel="canonical" href="https://www.homerepairslc.com/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20260926a">
-  <link rel="stylesheet" href="./homepage-redesign.css?v=20261209a">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Home Repair Services in Salt Lake City">
@@ -60,200 +55,53 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/studio.css">
+
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page="home">
+<header>
+<a class="brand" href="/"><svg viewBox="0 0 60 50" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M2 32 18 14 26 22M13 33 35 6 58 33M23 26V43H47V26M31 43V31H39V43M28 15 35 19 40 13"/></svg>Home Repair SLC</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+<nav id="nav"><a class="current" aria-current="page" href="/">Home</a><a href="/wallpaper-installation/">Wallpaper</a><a href="/services/flooring-installation/">Flooring</a><a href="/pre-listing-home-repairs/">Pre-listing</a><a href="/#services">Services</a><a href="/#rob">Meet Rob</a></nav>
+<a class="gold" href="tel:+13854399031">Call Rob</a>
+</header>
 
-  <header class="mobile-bar">
-    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-rail">☰ <span>Menu</span></button>
-    <a class="mobile-brand" href="/">Home Repair SLC</a>
-    <a class="mobile-call" data-phone-link href="tel:+13854399031">Call</a>
-  </header>
+<main id="top">
+<section class="hero"><div id="scene"><img src="/wallpaper-installation/assets/wallpaper-projects/full-room-after-angle.jpg" alt="Full-room wallpaper"></div>
+<div class="copy"><small>Midvale, Utah · Salt Lake County</small>
+<h1>Home Repair <em>SLC</em></h1><p>From a single accent wall to a full punch list. Work directly with Rob in Salt Lake County.</p>
+<div class="buttons"><a class="gold" href="#work">Explore my work</a><a class="outline" href="sms:+13854399031"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 11a9 9 0 0 1-13 8l-5 2 1-6A9 9 0 1 1 21 11Z"/><path d="M8 11h8"/></svg> Text Rob</a></div></div>
+<div class="controls"><span id="caption">Full-room wallpaper</span><button aria-label="Previous photo" data-step="-1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg></button><button aria-label="Next photo" data-step="1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></button></div></section>
+<section id="work" class="block"><small>Before &amp; after</small><div class="line"><h2>Selected projects</h2><span>Drag to compare · Tap a title for details</span></div>
+<div class="grid" id="cards">
+<article><div class="pair"><img src="/assets/home-gallery/whole-room-after.webp" alt="Floral wallpaper after" loading="lazy"><div class="before"><img src="/assets/home-gallery/whole-room-before.webp" alt="Floral wallpaper before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Floral wallpaper"></div><button class="open" data-view="0">Floral wallpaper<b>+</b></button></article>
+<article><div class="pair"><img src="/selected_pics/kew.flooring.after.JPEG" alt="LVP flooring after" loading="lazy"><div class="before"><img src="/selected_pics/kew.flooring.before.JPEG" alt="LVP flooring before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare LVP flooring"></div><button class="open" data-view="1">LVP flooring<b>+</b></button></article>
+<article><div class="pair"><img src="/assets/home-gallery/kitchen-install-after.webp" alt="Kitchen cabinets after" loading="lazy"><div class="before"><img src="/assets/home-gallery/kitchen-install-before.webp" alt="Kitchen cabinets before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Kitchen cabinets"></div><button class="open" data-view="2">Kitchen cabinets<b>+</b></button></article>
+<article hidden><div class="pair"><img src="/assets/home-gallery/ceiling-after.webp" alt="Drywall repair after" loading="lazy"><div class="before"><img src="/assets/home-gallery/ceiling-before.webp" alt="Drywall repair before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Drywall repair"></div><button class="open" data-view="4">Drywall repair<b>+</b></button></article>
+<article hidden><div class="pair"><img src="/assets/home-gallery/newborn-room-after.webp" alt="Nursery wallpaper after" loading="lazy"><div class="before"><img src="/assets/home-gallery/nursery-before.webp" alt="Nursery wallpaper before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Nursery wallpaper"></div><button class="open" data-view="3">Nursery wallpaper<b>+</b></button></article>
+<article hidden><div class="pair"><img src="/assets/home-services/turnover-after.webp" alt="Rental turnover after" loading="lazy"><div class="before"><img src="/assets/home-services/turnover-before.webp" alt="Rental turnover before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Rental turnover"></div><button class="open" data-view="5">Rental turnover<b>+</b></button></article>
+<article hidden><div class="pair"><img src="/selected_pics/flooring-install-stairs-after.webp" alt="Stair flooring after" loading="lazy"><div class="before"><img src="/selected_pics/flooring-install-stairs-before.jpg" alt="Stair flooring before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Stair flooring"></div><button class="open" data-view="6">Stair flooring<b>+</b></button></article>
+<article hidden><div class="pair"><img src="/assets/home-gallery/floral-after.webp" alt="Floral mural after" loading="lazy"><div class="before"><img src="/assets/home-gallery/floral-before.webp" alt="Floral mural before" loading="lazy"></div><span>Before</span><span>After</span><i><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></i><input type="range" min="0" max="100" value="50" aria-label="Compare Floral mural"></div><button class="open" data-view="7">Floral mural<b>+</b></button></article>
+</div>
+<button id="more" class="dark">View all 8 projects</button>
+</section>
 
-  <aside class="site-rail" id="site-rail" aria-label="Main navigation">
-    <a class="rail-brand" href="/" aria-label="Home Repair SLC home">
-      <span class="brand-mark" aria-hidden="true">⌂</span><span>HOME REPAIR SLC</span><small>INDEPENDENT HANDYMAN</small>
-    </a>
-    <nav class="rail-nav">
-      <a href="/pre-listing-home-repairs/"><span>[ 01 ]</span> PRE-LISTING</a>
-      <a href="/#services"><span>[ 02 ]</span> TENANT TURNOVERS</a>
-      <a href="/#services"><span>[ 03 ]</span> SERVICES</a>
-      <a href="/wallpaper-installation/"><span>[ 04 ]</span> WALLPAPER</a>
-      <a href="/services/flooring-installation/"><span>[ 05 ]</span> FLOORING</a>
-      <a href="/reviews/"><span>[ 06 ]</span> REVIEWS</a>
-    </nav>
-    <div class="rail-contact">
-      <a data-phone-link href="tel:+13854399031">☎ &nbsp;<span data-phone-display>(385) 439-9031</span></a>
-      <span>⌖ &nbsp;Midvale, Utah</span><span>Serving Salt Lake County</span>
-    </div>
-  </aside>
 
-  <div class="site-stage">
-  <main id="main" class="site-content">
-    <section class="design-hero" aria-labelledby="home-title">
-      <div class="design-collage" role="group" aria-label="Selected home repair project photos">
-        <figure class="collage-one"><img src="./selected_pics/kew.flooring.after.JPEG" alt="Finished flooring installation in a living room" fetchpriority="high" decoding="async"></figure>
-        <figure class="collage-two"><img src="./selected_pics/exterior_door3.JPEG" alt="Completed exterior door installation and trim detail" loading="lazy" decoding="async"></figure>
-        <figure class="collage-three"><img src="./selected_pics/wvcbath_before2.JPEG" alt="Bathroom before repair and update" loading="lazy" decoding="async"></figure>
-        <figure class="collage-four"><img src="./selected_pics/wvcbat_after2.JPEG" alt="Bathroom after repair and update" loading="lazy" decoding="async"></figure>
-      </div>
-      <div class="design-hero-copy">
-        <p class="design-eyebrow">Independent home repair · Midvale, Utah</p>
-        <h1 id="home-title">HOME REPAIR<br>SLC</h1>
-        <p class="design-subtitle">Serving Salt Lake County</p>
-        <p class="design-intro">Practical help for pre-listing punch lists, rental turnovers, wallpaper, flooring, and home repairs.</p>
-        <div class="design-actions">
-          <a class="design-button design-button-gold" href="/pre-listing-home-repairs/">For Sellers &amp; Realtors</a>
-          <a class="design-button" data-sms-link href="sms:+13854399031?body=Hi%20Rob%2C%20I%E2%80%99m%20looking%20for%20help%20with%20a%20rental%20turnover.">Tenant Turnovers</a>
-          <a class="design-button" data-phone-link href="tel:+13854399031" aria-label="Call Rob at 385-439-9031">☎ Call Rob</a>
-          <a class="design-button" href="#services">→ All Services</a>
-        </div>
-      </div>
-    </section>
+<section class="block" id="services"><small>Ways I can help</small><h2>Explore services</h2><div class="tiles">
+<a href="/wallpaper-installation/"><img src="/assets/home-gallery/whole-room-after.webp" alt="" loading="lazy">Wallpaper</a>
+<a href="/services/flooring-installation/"><img src="/selected_pics/flooring-install-light-floor.webp" alt="" loading="lazy">Flooring & trim</a>
+<a href="/pre-listing-home-repairs/"><img src="/pre-listing-home-repairs/assets/mulch-landscaping.jpg" alt="" loading="lazy">Pre-listing repairs</a>
+<a href="sms:+13854399031"><img src="/assets/home-services/turnover-after.webp" alt="" loading="lazy">Rental turnovers<span>Text Rob</span></a>
+<a href="sms:+13854399031"><img src="/assets/home-gallery/windows-doors-before-after.webp" alt="" loading="lazy">Doors & windows<span>Text Rob</span></a>
+<a href="sms:+13854399031"><img src="/assets/home-gallery/ceiling-after.webp" alt="" loading="lazy">Drywall & paint<span>Text Rob</span></a>
+<a href="sms:+13854399031"><img src="/pre-listing-home-repairs/assets/deck-repair.jpg" alt="" loading="lazy">Decks & stairs<span>Text Rob</span></a>
+<a href="sms:+13854399031"><img src="/assets/home-services/carpentry-canopy.webp" alt="" loading="lazy">Carpentry<span>Text Rob</span></a>
+</div></section>
+<section class="block meet" id="rob"><img src="/assets/rob-headshot.webp" alt="Rob K." loading="lazy"><div id="contact"><small>Meet your handyman</small><h2>Hey, I’m Rob.</h2><p>I’m based in Midvale and work across Salt Lake County. When you text me a photo, you’re talking to the same person who’ll show up with the tools.</p><a href="tel:+13854399031" class="dark">Call Rob</a> <a href="sms:+13854399031" class="gold">Text Rob</a></div></section>
+</main>
+<footer><span>Home Repair SLC &nbsp; / &nbsp; Midvale, Utah</span><a href="tel:+13854399031">(385) 439-9031</a><a href="https://www.google.com/maps/search/?api=1&query=Home+Repair+SLC&query_place_id=ChIJL9QUqe3o7S0RdzytVCHEnKo" target="_blank" rel="noopener">Read reviews on Google</a><a href="/reviews/">Leave a review</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></footer>
 
-    <section class="project-gallery" id="project-gallery" aria-labelledby="project-gallery-title">
-      <div class="gallery-heading">
-        <p class="design-eyebrow">Real projects · Salt Lake County</p>
-        <h2 id="project-gallery-title">See the difference, project by project.</h2>
-        <p>Browse real before-and-after examples from wallpaper, cabinet installation, LVP flooring, and door and window work.</p>
-      </div>
-      <div class="project-grid" id="project-grid">
-        <article class="project-card project-card-featured">
-          <div class="project-comparison" aria-label="Wallpaper project before and after">
-            <figure><img src="/assets/home-gallery/whole-room-before.webp" alt="Room before wallpaper installation, with bare walls and black-framed doors" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
-            <figure><img src="/assets/home-gallery/whole-room-after.webp" alt="Finished room with patterned wallpaper across the walls" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
-          </div>
-          <div class="project-copy">
-            <p class="project-kicker">Wallpaper · Whole room</p>
-            <h3>Wallpaper, carried through the window returns.</h3>
-            <p>A full-room installation with the pattern wrapped into the window returns for a considered finish.</p>
-            <details class="project-details">
-              <summary>See the window detail &amp; project setup</summary>
-              <div class="project-detail-photos">
-                <figure><img src="/assets/home-gallery/window-return.webp" alt="Close-up of wallpaper wrapped into a window return" loading="lazy" decoding="async"><figcaption>Wrapped window return</figcaption></figure>
-                <figure><img src="/assets/home-gallery/wallpaper-rolls.webp" alt="Wallpaper rolls staged for the full-room project" loading="lazy" decoding="async"><figcaption>40 rolls for the full project</figcaption></figure>
-              </div>
-            </details>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-comparison" aria-label="Floral mural project before and after">
-            <figure><img src="/assets/home-gallery/floral-before.webp" alt="Wall before floral mural installation" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
-            <figure><img src="/assets/home-gallery/floral-after.webp" alt="Wall finished with a large floral mural" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
-          </div>
-          <div class="project-copy"><p class="project-kicker">Wallpaper · Mural</p><h3>Floral feature wall</h3><p>A statement mural installed across the room’s feature walls.</p></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-comparison" aria-label="Nursery wallpaper project before and after">
-            <figure><img src="/assets/home-gallery/nursery-before.webp" alt="Nursery wall before the wallpaper and trim refresh" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
-            <figure><img src="/assets/home-gallery/newborn-room-after.webp" alt="Finished newborn room with wallpaper, painted paneling, and a furnished reading corner" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
-          </div>
-          <div class="project-copy"><p class="project-kicker">Wallpaper · Trim &amp; paint</p><h3>Nursery feature-wall refresh</h3><p>Wallpaper paired with painted accent trim for a finished room.</p></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-comparison" aria-label="Cabinet installation project before and after">
-            <figure><img src="/assets/home-gallery/kitchen-install-before.webp" alt="Kitchen before cabinet installation, with cabinet frames open and the work area in progress" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
-            <figure><img src="/assets/home-gallery/kitchen-install-after.webp" alt="Completed kitchen cabinet installation with white cabinets and finished lighting" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
-          </div>
-          <div class="project-copy"><p class="project-kicker">Cabinet installation</p><h3>New kitchen cabinets</h3><p>Cabinets installed to complete a refreshed kitchen.</p></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-comparison project-comparison-composite" aria-label="Window and door installation before and after">
-            <figure><img src="/assets/home-gallery/windows-doors-before-after.webp" alt="Window and patio door opening before installation and the completed exterior installation" loading="lazy" decoding="async"><figcaption>Before &amp; after</figcaption></figure>
-          </div>
-          <div class="project-copy"><p class="project-kicker">Windows &amp; doors</p><h3>Window and patio door installation</h3><p>A new window and exterior door installed and finished.</p></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-comparison project-comparison-composite" aria-label="LVP flooring installation before and after">
-            <figure><img src="/assets/home-gallery/lvp-flooring-before-after.webp" alt="Room before installation and after completion of light wood-look LVP flooring" loading="lazy" decoding="async"><figcaption>Before &amp; after</figcaption></figure>
-          </div>
-          <div class="project-copy"><p class="project-kicker">Flooring · LVP</p><h3>LVP flooring installation</h3><p>A room transformed with light wood-look LVP flooring.</p></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-comparison" aria-label="Drywall repair before and after">
-            <figure><img src="/assets/home-gallery/ceiling-before.webp" alt="Ceiling before drywall repair" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
-            <figure><img src="/assets/home-gallery/ceiling-after.webp" alt="Ceiling after drywall repair" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
-          </div>
-          <div class="project-copy"><p class="project-kicker">Drywall · Repair</p><h3>Drywall repair</h3><p>A damaged ceiling area repaired and finished.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="service-tiles-section" id="services" aria-labelledby="service-tiles-title">
-      <div class="service-tiles-heading">
-        <p class="design-eyebrow">Ways I can help</p>
-        <h2 id="service-tiles-title">One reliable contact for the next project.</h2>
-      </div>
-      <div class="service-tiles-grid">
-        <a class="service-tile" href="/pre-listing-home-repairs/" aria-label="See pre-listing repair and punch-list services">
-          <img src="/pre-listing-home-repairs/assets/mulch-landscaping.jpg" alt="Yard before and after cleanup and mulch work for improved curb appeal" loading="lazy" decoding="async">
-          <span class="service-tile-copy"><strong>Pre-Listing &amp; Repair Punch Lists</strong><span>Small repairs · touch-ups · curb appeal</span></span>
-        </a>
-        <a class="service-tile" data-sms-link href="sms:+13854399031?body=Hi%20Rob%2C%20I%E2%80%99m%20looking%20for%20help%20with%20a%20rental%20turnover." aria-label="Text Rob about a rental turnover">
-          <span class="service-tile-photo-pair" aria-label="Rental turnover before and after">
-            <span><img src="/assets/home-services/turnover-before.webp" alt="Kitchen before rental turnover refresh" loading="lazy" decoding="async"><b>Before</b></span>
-            <span><img src="/assets/home-services/turnover-after.webp" alt="Kitchen after rental turnover refresh" loading="lazy" decoding="async"><b>After</b></span>
-          </span>
-          <span class="service-tile-copy"><strong>Rental Turnovers</strong><span>Repairs · touch-ups · make-ready</span></span>
-        </a>
-        <a class="service-tile" href="/services/flooring-installation/" aria-label="See flooring and home repair services">
-          <span class="service-tile-composite"><img src="/assets/home-gallery/lvp-flooring-before-after.webp" alt="LVP flooring before and after" loading="lazy" decoding="async"></span>
-          <span class="service-tile-copy"><strong>Flooring &amp; Trim</strong><span>LVP · stairs · transitions</span></span>
-        </a>
-        <a class="service-tile" href="/wallpaper-installation/" aria-label="See wallpaper installation services">
-          <img src="/assets/home-gallery/whole-room-after.webp" alt="Finished room with patterned wallpaper across the walls" loading="lazy" decoding="async">
-          <span class="service-tile-copy"><strong>Wallpaper Installation &amp; Murals</strong><span>Accent walls · murals · removal &amp; prep</span></span>
-        </a>
-        <a class="service-tile" data-sms-link href="sms:+13854399031?body=Hi%20Rob%2C%20I%E2%80%99m%20looking%20for%20help%20with%20window%20or%20door%20installation." aria-label="Text Rob about window and door installation">
-          <span class="service-tile-composite"><img src="/assets/home-gallery/windows-doors-before-after.webp" alt="Window and patio door installation before and after" loading="lazy" decoding="async"></span>
-          <span class="service-tile-copy"><strong>Windows and Door Installation</strong><span>New windows · exterior doors · trim</span></span>
-        </a>
-        <a class="service-tile" data-sms-link href="sms:+13854399031?body=Hi%20Rob%2C%20I%E2%80%99m%20looking%20for%20help%20with%20drywall%20or%20painting." aria-label="Text Rob about drywall or painting">
-          <img src="/pre-listing-home-repairs/assets/drywall.jpg" alt="Basement before and after drywall and ceiling work" loading="lazy" decoding="async">
-          <span class="service-tile-copy"><strong>Drywall &amp; Paint</strong><span>Patches · repairs · finish work</span></span>
-        </a>
-        <a class="service-tile" data-sms-link href="sms:+13854399031?body=Hi%20Rob%2C%20I%E2%80%99m%20looking%20for%20help%20with%20deck%20or%20stair%20repairs." aria-label="Text Rob about deck or stair repairs">
-          <img src="/pre-listing-home-repairs/assets/deck-repair.jpg" alt="Decking and steps before and after repair" loading="lazy" decoding="async">
-          <span class="service-tile-copy"><strong>Decks &amp; Stairs</strong><span>Deck repairs · steps · landings</span></span>
-        </a>
-        <a class="service-tile" data-sms-link href="sms:+13854399031?body=Hi%20Rob%2C%20I%E2%80%99m%20looking%20for%20help%20with%20a%20carpentry%20or%20wall-panel%20project." aria-label="Text Rob about a carpentry or wall-panel project">
-          <img src="/assets/home-services/carpentry-canopy.webp" alt="Geometric wood-look wall panels installed as an accent wall" loading="lazy" decoding="async">
-          <span class="service-tile-copy"><strong>Carpentry</strong><span>Accent walls · wall panels · finish details</span></span>
-        </a>
-      </div>
-      <div class="home-mobile-contact" aria-label="Contact Home Repair SLC">
-        <a data-phone-link href="tel:+13854399031">Call Rob</a>
-        <a data-sms-link href="sms:+13854399031">Text Rob</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container site-footer-inner">
-      <p>&copy; Home Repair SLC</p>
-      <nav aria-label="Site links">
-        <a href="/pre-listing-home-repairs/">Pre-listing repairs</a>
-        <a href="/wallpaper-installation/">Wallpaper</a>
-        <a href="/services/flooring-installation/">Flooring</a>
-        <a href="/reviews/">Reviews</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
-      </nav>
-    </div>
-  </footer>
-  </div>
-
-  <noscript>
-    <div class="noscript-note">JavaScript is disabled. You can still call or text.</div>
-  </noscript>
-
-  <script src="./script.js?v=20260926a" defer></script>
-  <script src="./site-rail.js?v=20261209a" defer></script>
-</body>
-</html>
+<dialog id="photo-dialog" aria-labelledby="photo-title"><button class="close" aria-label="Close">×</button>
+<div id="viewer"><img alt=""><div class="controls"><span></span><button aria-label="Previous photo" data-step="-1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 4 7 10 13 16"/></svg></button><button aria-label="Next photo" data-step="1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4 13 10 7 16"/></svg></button></div><h2 id="photo-title"></h2><p></p><a class="gold" href="sms:+13854399031">Text Rob</a></div></dialog>
+<script src="/project-gallery.js"></script>
+</body></html>
